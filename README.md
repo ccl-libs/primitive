@@ -22,7 +22,7 @@ For more examples and API documentation, see [Usage Documentation](docs/usage.md
 
 ## Manual Integration
 
-Download [primitive.h](https://github.com/DanielArndt0/primitive/blob/main/include/primitive.h) from the repository and add it to your project's include directory.
+Download [primitive.h](https://github.com/ccl-libs/primitive/blob/main/include/primitive.h) from the repository and add it to your project's include directory.
 
 Include the header using `#include "primitive.h"`. No separate compilation is required.
 
@@ -37,7 +37,7 @@ include(FetchContent)
 
 FetchContent_Declare(
     primitive
-    GIT_REPOSITORY https://github.com/DanielArndt0/primitive.git
+    GIT_REPOSITORY https://github.com/ccl-libs/primitive.git
     GIT_TAG v1.0.0
 )
 
